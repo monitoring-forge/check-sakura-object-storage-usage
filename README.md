@@ -61,3 +61,13 @@ max_check_attempts = 2
 ## For more information
 - `check-sakura-object-storage-usage -h` を実行することで、コマンドラインオプションを取得できます.
 - このプラグインは, さくらのオブジェクトストレージ APIを使用しています。詳しいAPIドキュメントはこちらを参照ください. [さくらのオブジェクトストレージ APIドキュメント](https://manual.sakura.ad.jp/api/cloud/objectstorage/)
+
+## Verify release archives
+
+Verify the build provenance of a downloaded release archive with the GitHub CLI:
+
+```sh
+gh attestation verify check-sakura-object-storage-usage_linux_amd64.zip --repo monitoring-forge/check-sakura-object-storage-usage
+```
+
+Use the downloaded archive name for other platforms. Attestations are available for releases published after this workflow was introduced.
